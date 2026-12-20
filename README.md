@@ -8,3 +8,4 @@ LED display wall company: public website, panels and Django API.
 **Website:** `cd web/public-website && npm install && npm run dev` (proxies `/api` to port 8000).
 
 **Tests:** `python manage.py test` (backend), `npm test` (website).
+
