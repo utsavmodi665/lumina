@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-paper font-sans text-ink antialiased; }
+  h1, h2, h3 { @apply font-display; }
+}
+
+/* LED wall: each tile pulses between emerald and gold tones. */
+@keyframes tile { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+.led-tile { animation: tile 4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .led-tile { animation: none; opacity: .7; } }
